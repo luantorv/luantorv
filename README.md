@@ -11,7 +11,6 @@
 ### About me
 - **Current Role:** Junior Developer at Almar Autos S.A. — web app development, security remediation, refactoring, and CI/CD.
 - **Also:** Freelance Linux Infrastructure and Application Deployment Administrator (Debian, Docker, Nginx, FastAPI, PostgreSQL).
-- **Academic Affiliation:** Teaching Assistant in Análisis I and Elementos de Matemática (UNaM).
 - **Interests:** DevOps, Machine Learning, MLOps, process automation, and reproducible infrastructure (NixOS).
 
 ### Main Projects
