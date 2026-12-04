@@ -42,18 +42,3 @@
     <img src="./assets/contact/portfolio.svg" alt="Portfolio: View My Work" />
   </a>
 </p>
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=luantorv&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luantorv&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
-### GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=luantorv&theme=tokyonight&hide_border=true" />
-</p>
